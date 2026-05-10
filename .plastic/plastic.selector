@@ -1,0 +1,4 @@
+repository "GorillaTemplate/GorillaTemplate 2026-05-10_18-17-18@5773867863005@cloud"
+  path "/"
+    br "/main"
+    co "/main"
